@@ -1,0 +1,6 @@
+2026-12-30T08:43:47Z INFO Logging to /tmp/logs/update_2026-12-30T08-43-47Z.log.
+2026-12-30T08:43:47Z INFO Update dandiset-id-to-total-size (base directory /tmp).
+2026-12-30T08:43:53Z INFO Loaded 894794 usage paths and 892130 asset sizes.
+2026-12-30T08:43:53Z INFO Totalling asset sizes across 709 Dandisets.
+2026-12-30T08:43:54Z INFO Wrote 709 records to /tmp/derivatives/dandiset_id_to_total_size.zarr in 0.0 min (peak memory 835 MiB).
+2026-12-30T08:43:54Z INFO 21 Dandisets have at least one content ID without a resolved size.
